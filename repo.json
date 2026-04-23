@@ -1,0 +1,20 @@
+[
+  {
+    "Name": "ansiwrap",
+    "Description": "A tool to make ANSI escapes easier to use",
+    "Website": "https://github.com/BuriXon-code/micro-ansiwrap-plugin",
+    "Author": "Kamil BuriXon Burek",
+    "Tags": ["plugin"],
+    "License": "MIT",
+    "Versions": [
+      {
+        "Version": "1.0.0",
+        "Url": "https://github.com/BuriXon-code/micro-ansiwrap-plugin/raw/main/ansiwrap-1.0.0.zip",
+        "Require": {
+          "micro": ">=2.0.0"
+        }
+      }
+      }
+    ]
+  }
+]
